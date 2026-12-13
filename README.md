@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 💻 🛠️ ⚙️ 🟩 🫒 🦚 Nodejs Service Runtime
+## 💻 Nodejs Service Runtime
 
-**About:** Node.js Service Runtime is an ECO-SYS project concept for Languages and application stacks, documented in a dedicated repository.
+**About 🛠️:** Node.js Service Runtime is an ECO-SYS project concept for ⚙️ Languages and application stacks, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-nodejs-service-runtime/](https://simoouahbighalinoa.github.io/eco-nodejs-service-runtime/)
+🟩 **Website:** [https://simoouahbighalinoa.github.io/eco-nodejs-service-runtime/](https://simoouahbighalinoa.github.io/eco-nodejs-service-runtime/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🫒:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦚 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
