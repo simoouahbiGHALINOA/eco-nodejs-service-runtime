@@ -1,5 +1,5 @@
 {
-  "name": "eco-nodejs-service-runtime",
+  "name": "@eco/nodejs-service-runtime",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
